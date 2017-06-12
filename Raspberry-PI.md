@@ -5,7 +5,12 @@ Erstes sollte der Raspberry Pi konfiguriert werden.
 [Grundkonfiguration](https://raspberry.tips/raspberrypi-einsteiger/raspberry-pi-einsteiger-guide-konfigurieren-teil-3/)
 
 diese beiden Programme werden benötigt um die DashButtons später zu finden.
-`sudo apt-get install scapy tcpdump`
+`sudo apt-get install scapy tcpdump
+dfg
+dfg
+dfgd
+gf
+dfg`
 
 Der Folgende Abschnitt sorgt für die Initialisierung der MAC-Adressen der Buttons 
 
