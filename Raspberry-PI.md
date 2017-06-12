@@ -8,9 +8,8 @@ diese beiden Programme werden benötigt um die DashButtons später zu finden.
 `sudo apt-get install scapy tcpdump`
 
 Der Folgende Abschnitt sorgt für die Initialisierung der MAC-Adressen der Buttons 
-`das ist ein 
-from scapy.all import *
-test`
+`from scapy.all import *
+test cc`
 
  def arp_display(pkt):
   if pkt.haslayer(DHCP):
