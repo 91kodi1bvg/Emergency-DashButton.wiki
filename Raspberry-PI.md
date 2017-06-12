@@ -9,11 +9,9 @@ diese beiden Programme werden benötigt um die DashButtons später zu finden.
 
 Der Folgende Abschnitt sorgt für die Initialisierung der MAC-Adressen der Buttons 
 `from scapy.all import *
-test cc`
-
  def arp_display(pkt):
   if pkt.haslayer(DHCP):
     print pkt[Ether].src
 
 print "Druecken Sie den Dashbutton"
-print sniff(prn=arp_display, filter="(udp and (port 67 or 68))", store=0)
+print sniff(prn=arp_display, filter="(udp and (port 67 or 68))", store=0) cc`
