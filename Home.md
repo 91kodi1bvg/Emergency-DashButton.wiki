@@ -1,2 +1,1 @@
 Der zuverlässige „Emergency-Button“ ist eine portable und rebuste Lösung. Per E-Mail erfahren Kontaktpersonen von der Notsituation. Freunde und Familie können so schneller zur Hilfe eilen — oder sofort die Krankenwangen alarmieren. Die Lösung ist je Einsatzzweck frei konfigurierbar. Das Gerät ist sehr handlich, verfügt über ein hochwertiges Design sowie über einen langlebigen Akku. 
-![](https://multiculturalmarriage.files.wordpress.com/2013/07/help-button-hi.png)
