@@ -26,3 +26,5 @@ Für die Nutzung der GoogleDocs müssen folgende programme installiert werden
 sudo pip install gspread
 sudo pip install --upgrade oauth2client
 ```
+
+https://docs.google.com/spreadsheets/d/1bOYdlPPzAJKU_jrCtBR7uPHkmb8aE35SGqCPvQSsuRM/edit?usp=sharing
