@@ -4,19 +4,22 @@ Als Erstes sollte der W-Lan-Zugang hergestellt werden. Die Zugangsdaten werden v
 
 # 2. Dash Button
 
-Für das Einrichten des Dash Buttons braucht man lediglich ein Smartphone mit der Amazon-App für iOS oder Android. zurerst muss das Dush Button bei der erste Einrichtung über Bluetooth mit der App verbunden. Danch folgt über die App die eingabe von Wlan-Zugangsdaten auf dem Dush-Button, somit kann es direkte Verbindung mit dem Internet aufbauen. Detaillierte Anleitung finden Sie hier:
+Für das Einrichten des Dash Buttons braucht man lediglich ein Smartphone mit der Amazon-App für iOS oder Android. Der Dash Button ist daher bei der erste Einrichtung über Bluetooth mit der App zu verbinden. Anschließend folgt über die App-Eingabe Einrichtung der Wlan-Zugangsdaten für den Dush-Button, dadurch ist die direkte Verbindung mit dem Internet möglich. Detaillierte Anleitung finden Sie hier: https://www.amazon.de/gp/help/customer/display.html?nodeId=201746340
 
-https://www.amazon.de/gp/help/customer/display.html?nodeId=201746340
+# 3. IFTTT
+Im Folgenden werden zwei Beispiele näher erläutert:
 
+> 1. Eintrag in GoogleDocs
+> 1. Versenden einer Email mit vordefinierten Text und Empfänger
 
-# 3. Raspberry Pi
+# 4. Raspberry Pi
 Im zweiten Schritt erfolgt die Einrichtung des RaspberryPi, dies ist notwendig um die Kommunikation zwischen den BashButton und der Anwendungen zu gewährleisten.
- ### 3.1 RPi Grundkonfiguration
+### 4.1 RPi Grundkonfiguration
 
 Erstes sollte der Raspberry Pi konfiguriert werden.
 [Grundkonfiguration](https://raspberry.tips/raspberrypi-einsteiger/raspberry-pi-einsteiger-guide-konfigurieren-teil-3/)
 
- ### 3.2 DashButton
+### 4.2 DashButton
 diese beiden Programme werden benötigt um die DashButtons später zu finden.
 ```
 sudo apt-get install scapy tcpdump
@@ -32,7 +35,7 @@ print "Druecken Sie den Dashbutton"
 print sniff(prn=arp_display, filter="(udp and (port 67 or 68))", store=0)
 ````
 
-  ### 3.3 GoogleDocs
+### 4.3 GoogleDocs
 Für die Nutzung der GoogleDocs müssen folgende programme installiert werden
 ```
 sudo pip install gspread
