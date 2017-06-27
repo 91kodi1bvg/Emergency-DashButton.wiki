@@ -1,11 +1,11 @@
 ###  Abdelkader W.
 * Github
 * Dokumentation
-* Dash Button Konfiguration
+* Dash Button
 ### Dimitri K.
 * Github
-* Raspberry Konfiguration
-* IFTTT Konfiguration
+* Raspberry
+* IFTTT
 ### Waleri J.
-* Netzwerk Einrichtung
-* Philips Hue Konfiguration
+* Netzwerk
+* Philips Hue
