@@ -10,6 +10,14 @@ grobe Beschreibung
 
 grobe Beschreibung
 
+# 3. IFTTT
+
+**IFTTT** steht für **“if this then that”** ist ein Webdienst, der unterschiedliche Dienste, Webseiten und Apps miteinander verknüpft. Die verknüpften Dienste können über [**IFTTT**](https://ifttt.com) auf ein definiertes Ereignis reagieren und somit kleine Prozesse automatisch ablaufen lassen.
+
+**IFTTT** ermöglicht Benutzern Anwendungen nach dem Motto “If this then that” („Wenn dies dann das“) zu erstellen. Der “this”-Teil der Anwendung wird **Trigger** (Auslöser) genannt. Beispiele für einen Trigger sind „Ich wurde auf einem Foto markiert“ oder „ein Knopf wurde gedrückt“. Der “that”-Teil der Anwendung wird **Aktion** genannt. Beispiel für Aktionen sind „sende eine Textnachricht“ oder „Erzeuge eine Statusmeldung“. Die Kombination aus Trigger und Aktion wird Anwendung (Applet) genannt. 
+
+![IFTTT](http://cdn.makeuseof.com/wp-content/uploads/2015/08/ifttt-event2.png?x92042)
+
 # 4. Raspberry Pi
 
 Der Raspberry ist eine kreditkartengroßer Platinencomputer, der vor allem bei Bastlern sehr begehrt ist. Auf ihm läuft in der Regel ein angepasstes Linux Betriebssystem, ab der Version 2 wird jedoch auch Windows 10 unterstützt.
