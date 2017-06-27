@@ -1,6 +1,6 @@
 # 1. Wlan
 
-Als Erstes sollte der W-Lan-Zugang hergestellt werden. Die Zugangsdaten werden von dem RaspberryPi und den DashButtons benötigt. 
+Internetzugang findet über einen TP-LINK 450Mbps Wireless N Router: TL-WR940N Name: TP-LINK_69E8_ IoT_DASH_Button Einrichtung: http://tplinkwifi.net
 
 # 2. Dash Button
 
