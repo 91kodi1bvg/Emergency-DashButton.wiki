@@ -19,4 +19,4 @@ Heimautomatisierung, Wetterstation, Media Center und vielem mehr.
 
 In Unserem Beispiel wird der Raspberry Pi der 3 generation werden, nähere Informationen [hier](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/).
 
-![https://www.raspberrypi.org/app/uploads/2017/05/Raspberry-Pi-3-1-462x322.jpg](RaspberryPi3)
+![RaspberryPi3](https://www.raspberrypi.org/app/uploads/2017/05/Raspberry-Pi-3-1-462x322.jpg)
