@@ -7,7 +7,3 @@ In der Veranstaltung IOT haben wir die Amazon Dash Buttons analysiert und in ein
 
 ### Raumdatenerfassung
 ![Raumdaten](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/Presentation/Process/Raumdaten.jpg?raw=true)
-
-Internetzugang findet über einen TP-LINK 450Mbps Wireless N Router: TL-WR940N
-Name: TP-LINK_69E8_ IoT_DASH_Button
-Einrichtung: http://tplinkwifi.net
