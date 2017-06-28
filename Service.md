@@ -14,6 +14,16 @@ Im Folgenden werden zwei Beispiele näher erläutert:
 > 1. Eintrag in GoogleDocs
 > 1. Versenden einer Email mit vordefinierten Text und Empfänger
 
+
+
+![IFTTT](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/Presentation/Process/IFTTT-Eevent.png?raw=true)
+![eMail](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/Presentation/Process/IFTT-E-Mail.png?raw=true)
+
+
+
+
+
+
 # 5. Raspberry Pi
 Im zweiten Schritt erfolgt die Einrichtung des RaspberryPi, dies ist notwendig um die Kommunikation zwischen den BashButton und der Anwendungen zu gewährleisten.
 ### 5.1 RPi Grundkonfiguration
