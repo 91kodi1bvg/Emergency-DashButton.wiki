@@ -4,7 +4,6 @@
 * Dash Button
 
 ### Dimitri K.
-* VPC (Raumdaten)
 * IFTTT
 * Github
 * RaspberryPI (Python)
