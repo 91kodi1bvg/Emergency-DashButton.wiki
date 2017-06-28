@@ -25,6 +25,6 @@ Der Raspberry ist eine kreditkartengroßer Platinencomputer, der vor allem bei B
 Durch den geringen Stromverbrauchs eignet sich der Raspberry Pi auch ideal als kleiner Heimserver, Desktop PC, Homeserver
 Heimautomatisierung, Wetterstation, Media Center und vielem mehr.
 
-In Unserem Beispiel wird der Raspberry Pi der 3 generation werden, nähere Informationen [hier](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/).
+In unserem Beispiel wird der RaspberryPi der 3. Generation verwendet, nähere Informationen [hier](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/).
 
 ![RaspberryPi3](https://www.raspberrypi.org/app/uploads/2017/05/Raspberry-Pi-3-1-462x322.jpg)
