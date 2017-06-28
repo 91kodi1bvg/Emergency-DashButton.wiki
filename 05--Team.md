@@ -2,10 +2,13 @@
 * Github
 * Dokumentation
 * Dash Button
+
 ### Dimitri K.
-* Github
-* Raspberry
 * IFTTT
+* Github
+* RaspberryPI (Python)
+
 ### Waleri J.
 * Netzwerk
 * Philips Hue
+* Ablaufdiagramm
