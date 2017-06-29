@@ -34,7 +34,7 @@ Erstes sollte der Raspberry Pi konfiguriert werden.
 ### 5.2 DashButton
 diese beiden Programme werden benötigt um die DashButtons später zu finden.
 ```
-sudo apt-get install scapy tcpdump
+sudo apt-get install python- scapy tcpdump 
 ```
 
 Mit dem folgende Abschnitt [DashFinder.py](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/dashfinder.py) lassen sich die MAC-Adressen der jeweiligen DashButtons erkennen. 
@@ -46,12 +46,65 @@ def arp_display(pkt):
 print "Druecken Sie den Dashbutton"
 print sniff(prn=arp_display, filter="(udp and (port 67 or 68))", store=0)
 ````
+### 5.5 E-Mail mit IFTTT
+Die folgende Methode ruft die IFTT URL mittels Post-Requests auf und löst dadurch das Event (E-Mail) aus. 
+````
+def ifttt_post(value):
+    #IFTT URL mit dem E-Mail Event, kann direkt von der IFTTT Seite kopiert werden.
+    url = 'https://maker.ifttt.com/trigger/Patient/with/key/1ZtlOAudE_eoCRCU0UVsa'
+    #Hier übergeben wir Parameter an die URL. Diese werden direkt beim Aufruf uebergeben (Value)
+    query = {'value1': value}
+    #Hier wird die URL zusammengebaut und der Request ausgelöst. 
+    res = requests.post(url, data=query)
+    #Hier wird die Antwort auf der Konsole ausgegeben
+    print(res.text)
+````
+### 5.4 GoogleTabellen mit IFTTT
 
-### 5.3 GoogleDocs
+```
+def 2google(name):
+    url = 'https://maker.ifttt.com/trigger/2google/with/key/1ZtlOAudE_eoCRCU0UVsa'
+    lt = localtime()
+    wochentag = strftime("%A",lt)
+    query = {'value1': wochentag , 'value2' : name}
+    res = requests.post(url, data=query)
+    print(res.text)
+```
+### 5.5 GoogleTabellen mit Python
 Für die Nutzung der GoogleDocs müssen folgende programme installiert werden
 ```
 sudo pip install gspread
 sudo pip install --upgrade oauth2client
 ```
+Um in die Google Tabellen schreiben zu können wird folgender 2google.py benötigt. 
 
+```
+from scapy.all import *
+import subprocess
+import requests
+import time
+import gspread
+import locale
+from time import *
+from oauth2client.service_account import *
+
+def 2google(message = ''):
+  scope = ['https://spreadsheets.google.com/feeds']
+  #Die Credentials sollten als erstes angelget werden und der Pfad angepasst
+  credentials = ServiceAccountCredentials.from_json_keyfile_name('/home/pi/credentials.json', scope)
+  gspeadcreds = gspread.authorize(credentials)
+  # Der Schlüssel sollte von der GoogleTabelle übernommen werden
+  wkeys = gc.open_by_key("1Y34234pudshjalhJHDSAHLdhjknsaSADAioe").sheet1
+  lotime = localtime()
+  uhrzeit = strftime("%-H:%M",lt)
+  wochentag = strftime("%A",lt)
+  print wochentag
+  print uhrzeit
+  wkeys.append_row([,wochentag,uhrzeit,message])
+  
+2google("DK")  
+```
+weiter Infos: 
+[GIT- Spreadsheets](https://github.com/burnash/gspread)
+[Spreadsheets](https://www.mattcutts.com/blog/write-google-spreadsheet-from-python/)
 https://docs.google.com/spreadsheets/d/1bOYdlPPzAJKU_jrCtBR7uPHkmb8aE35SGqCPvQSsuRM/edit?usp=sharing
