@@ -10,7 +10,7 @@ Linkadresse zu der Bedienungseinleitung ist hier:
 [[TL-WR940N(EU)_V6_User Guide | http://static.tp-link.com/1910012105_TL-WR940N(EU)_V6_UG.pdf]]
 
 # 2. Dash Button
-
+Das Dash-Knopf von Amazon ist ein physischer elektronischer Knopf. Mit einem Druck auf den Knopf kann damit ein zuvor festgelegter Artikel bestellt werden. Damit will das Unternehmen den Einkauf von regelmäßig benötigten Artikeln einfacher machen, der Dash-Button soll das Sparabo ergänzen.
 grobe Beschreibung
 
 # 3. Philips Hue
