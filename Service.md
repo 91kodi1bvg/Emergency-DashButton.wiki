@@ -1,6 +1,7 @@
 # 1. Wlan
 Internetzugang fand über einen TP-LINK 450Mbps Wireless N Router: TL-WR940N <br> 
-Einrichtung: http://tplinkwifi.net
+Linkadresse zu der Bedienungseinleitung findet man hier:
+[[TL-WR940N(EU)_V6_User Guide | http://static.tp-link.com/1910012105_TL-WR940N(EU)_V6_UG.pdf]]
 
 # 2. Dash Button
 
