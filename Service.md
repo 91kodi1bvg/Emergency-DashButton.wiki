@@ -1,5 +1,5 @@
 # 1. Wlan
-Internetzugang findet über einen TP-LINK 450Mbps Wireless N Router: TL-WR940N <br> 
+Internetzugang fand über einen TP-LINK 450Mbps Wireless N Router: TL-WR940N <br> 
 Einrichtung: http://tplinkwifi.net
 
 # 2. Dash Button
@@ -7,7 +7,28 @@ Einrichtung: http://tplinkwifi.net
 Für das Einrichten des Dash Buttons braucht man lediglich ein Smartphone mit der Amazon-App für iOS oder Android. Der Dash Button ist daher bei der erste Einrichtung über Bluetooth mit der App zu verbinden. Anschließend folgt über die App-Eingabe Einrichtung der Wlan-Zugangsdaten für den Dush-Button, dadurch ist die direkte Verbindung mit dem Internet möglich. Detaillierte Anleitung finden Sie hier: https://www.amazon.de/gp/help/customer/display.html?nodeId=201746340
 
 # 3. Philips Hue
+Im Projekt benutze integrative Lösung von Home Assistant hat uns ermöglicht die Bedienung der Hue-Lampe mit Python mit wenig Code zu Testen.
 
+Einzuschalten: 
+````
+import homeassistant.remote as remote
+from homeassistant.const import STATE_ON
+
+api = remote.API('192.168.1.188:8123', '')
+remote.set_state(api, 'light.hue_color_lamp_1', new_state=STATE_ON)
+````
+oder auszuschalten: 
+````
+import homeassistant.remote as remote
+from homeassistant.const import STATE_OFF
+
+api = remote.API('192.168.1.188:8123', '')
+remote.set_state(api, 'light.hue_color_lamp_1', new_state=STATE_OFF)
+````
+
+![Persönliche kabellose Beleuchtung](https://images.philips.com/is/image/PhilipsConsumer/8718291241737-IMS-de_DE?wid=494&hei=435&$pnglarge$)
+
+Für weitere Implementierung könnte betrachtet werden die bestimmten Farbtöne, Kontraste oder ein Spektrum an verschiedenen Farben, einzusetzen um die ideale Beleuchtung für evtl. bestimmte Zeiten zu integrieren. 
 # 4. IFTTT
 Im Folgenden werden zwei Beispiele näher erläutert:
 
