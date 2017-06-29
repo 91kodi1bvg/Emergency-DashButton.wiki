@@ -3,4 +3,5 @@
 3. [Technologie](https://github.com/91kodi1bvg/Emergency-DashButton/wiki/Technologie)
 4. [Service](https://github.com/91kodi1bvg/Emergency-DashButton/wiki/Service)
 5. [MVP](https://github.com/91kodi1bvg/Emergency-DashButton/wiki/MVP)
+5. [Methodik](https://github.com/91kodi1bvg/Emergency-DashButton/wiki/Architectur)
 6. [Team](https://github.com/91kodi1bvg/Emergency-DashButton/wiki/Team)
