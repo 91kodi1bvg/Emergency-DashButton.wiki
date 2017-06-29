@@ -13,6 +13,8 @@ Linkadresse zu der Bedienungseinleitung ist hier:
 Das Dash-Knopf von Amazon ist ein physischer elektronischer Knopf. Mit einem Druck auf den Knopf kann damit ein zuvor festgelegter Artikel bestellt werden. Damit will das Unternehmen den Einkauf von regelmäßig benötigten Artikeln einfacher machen, der Dash-Button soll das Sparabo ergänzen.
 grobe Beschreibung
 
+![Einrichten Dash Button](https://m.media-amazon.com/images/G/03/kindle/dp/2016/DASH/CP/BTF_01-CP-de-1200x607._CB281947212_.jpg)
+
 # 3. Philips Hue
 Die Idee der Integration der Hue-Lampe war auf der Hand: sehr einfache Implementierung und Kommunikative Fähigkeiten über das Internet. 
 Es ist uns gelungen die Hue–Lampe ins Projekt zu integrieren und positiv zu testen. 
