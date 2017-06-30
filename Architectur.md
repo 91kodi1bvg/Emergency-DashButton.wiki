@@ -16,7 +16,8 @@ Das BPMN zeigt eine klare Trennung zwischen Patienten und der Krankenstation/Pfl
 Durch das EPK erhält man eine Übersicht über die Ereignisse und den Ablauf.
 ![EPK](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/Presentation/Process/EPK_Dash%20Button.png)	 					
 
-# 3. Einordnung in IoT Architekturen
+# 3. Darstellung der IoT Architekturen
+Für unser Projekt war es sehr wichtig die richtige Architektur zu benutzen, weil sie ist der Schlüssel für das Internet der Dinge. Um aber mit dem Projekt in der kurzen Zeit fertig zu werden und Erfolgsergebnisse darstellen zu können, haben wir uns knapp gehalten. Die Auswahl dieser Architektur hat sich für das Projekt bestätigt.
 ![](https://raw.githubusercontent.com/91kodi1bvg/Emergency-DashButton/master/Presentation/Process/Einordnung%20in%20IoT%20Architekturen.png)
 
 # 4. Aufzeigen des geschäftsrelevanten Beitrags 
