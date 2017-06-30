@@ -17,6 +17,6 @@ Durch das EPK erhält man eine Übersicht über die Ereignisse und den Ablauf.
 ![EPK](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/Presentation/Process/EPK_Dash%20Button.png)	 					
 
 # 3. Einordnung in IoT Architekturen
-![]( Emergency-DashButton/Presentation/Process/Einordnung in IoT Architekturen.png )	
+![](https://raw.githubusercontent.com/91kodi1bvg/Emergency-DashButton/master/Presentation/Process/Einordnung%20in%20IoT%20Architekturen.png)
 # 4. Aufzeigen des geschäftsrelevanten Beitrags 
 ![BMC](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/Presentation/Process/BMC.png?raw=true)
