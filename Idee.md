@@ -10,3 +10,6 @@ Diese Idee haben wir für gut Befunden und haben darauf unser Vorgehen aufgebaut
 
 ### Raumdatenerfassung
 ![Raumdaten](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/Presentation/Process/Raumdaten.jpg?raw=true)
+
+### Wahlomat
+![Wahlomat](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/Presentation/Process/Voting.png?raw=true)
