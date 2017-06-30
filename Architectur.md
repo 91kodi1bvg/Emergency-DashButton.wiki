@@ -4,9 +4,8 @@ Das folgende Bild zeigt die Gesamtstruktur des Prozesses, welches von dem klicke
 
 Während unseres Projekte in IOT, haben während des [Hackathons](https://de.wikipedia.org/wiki/Hackathon) Idee gesammelt, bewertet, eingeteilt und ausgearbeitet. Begonnen hat das Projekt mit der Ideenfindung, wo wir die [Ideen](https://github.com/91kodi1bvg/Emergency-DashButton/wiki/Idee) gesammelt und in einer Diskussion bewertet haben. Anschließend wurde die ausgewählte Idee [Skizziert](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/Presentation/Process/ProcessA.png?raw=true) und Ausgearbeitet, dabei haben wir die Aufgaben im [Team](https://github.com/91kodi1bvg/Emergency-DashButton/wiki/Team) verteilt und uns so auf die einzelnen Schritte fokussiert. Dabei Stand das [MVP](https://github.com/91kodi1bvg/Emergency-DashButton/wiki/MVP) im Vordergrund, welchen wir auch nach der Hälfte der vorgegeben Zeit auch erreicht haben. So war es uns mögliche, einige weiter Schritte bzw. Ideen einzubauen. Wie bspw. die Ausgabe der Daten in ein [Google Spreadsheet](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/Presentation/Process/GoogleDOCS.png?raw=true) oder die Ansteuerung der [Philips Hue](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/Presentation/Process/HUE.png?raw=true).
 
-# 2. IoT Entwurfsmethoden
+# 2. Darstellung der IoT-Entwurfsmethoden
 Um sich den Ablauf besser vorstellen zu können haben wir folgende Diagramme zur Veranschaulichung erstellt: 
-
 
 #### Business Process Model and Notation (BPMN)
 Das BPMN zeigt eine klare Trennung zwischen Patienten und der Krankenstation/Pfleger.
@@ -23,4 +22,5 @@ Für unser Projekt war es sehr wichtig die richtige Architektur zu benutzen, wei
 # 4. Aufzeigen des geschäftsrelevanten Beitrags 
 Mit unserem Business Model Canvas möchten wir einen Überblick über die wichtigsten Schlüsselfaktoren unseres Geschäftsmodells zu verschaffen und an Beispielen die Idee verständlich darstellen.
 ![BMC](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/Presentation/Process/BMC.png?raw=true)
+
 Dabei handelt es sich um eine BMC-Methode von Alexander Osterwalder.
