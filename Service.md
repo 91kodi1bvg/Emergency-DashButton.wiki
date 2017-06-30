@@ -1,5 +1,26 @@
 # 1. Wlan
 Internetzugang fand über einen TP-LINK 450Mbps Wireless N Router: TL-WR940N <br> 
+Der router dangierte als AccessPoint für das Projekt. Alle Clients kommunizierten drüber. 
+
+Nach der Einrichtung der DashButtons bei Amazon wurden die Zugänge ins Internet per MAC-Blokade verboten.
+(Wireless MAC Filtering) Damit ist es möglich to Deny or allow specific wireless client devices to access my network by their MAC addresses. For example, you want the wireless client A with the MAC address 00-0A-EB-B0-00-0B and the wireless client B with the MAC address 00-0A-EB-00-07-5F to access. Quelle: siehe unten. 
+Wie waren die Schritte:
+````
+1. Visit http://tplinkwifi.net or 192.168.0.1 in the address bar of a web browser, and log in with the username and
+password you set for the router.
+2. Go to Wireless > Wireless MAC Filtering.
+3. Click Enable to enable the Wireless MAC Filtering function.
+4. Select Allow the stations specified by any enabled entries in the list to access as the filtering rule.
+5. Delete or disable all entries if there are any entries already.
+6. Click Add New and fill in the blanks.
+1 ) Enter the MAC address 00-0A-EB-B0-00-0B/00-0A-EB-00-07-5F in the MAC Address field.
+2 ) Enter wireless client A/B in the Description field.
+3 ) Leave the status as Enabled.
+4 ) Click Save and click Back.
+7. The configured
+````
+Fertig!
+
 Linkadresse zu der Bedienungseinleitung findet man hier:
 [[TL-WR940N(EU)_V6_User Guide | http://static.tp-link.com/1910012105_TL-WR940N(EU)_V6_UG.pdf]]
 
