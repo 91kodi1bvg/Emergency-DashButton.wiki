@@ -4,12 +4,16 @@ In der Veranstaltung IoT haben wir zum ersten mal die Amazon Dash Buttons kennen
 Dabei sind folgende Ideen entstanden:  
 <br>
 
-### Notfall 
-Diese Idee haben wir für gut Befunden und haben darauf unser Vorgehen aufgebaut.
-![Notfall](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/Presentation/Process/Notfall.jpg?raw=true)
-
 ### Raumdatenerfassung
 ![Raumdaten](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/Presentation/Process/Raumdaten.jpg?raw=true)
 
-### Wahlomat
+### Wahl-O-Mat
 ![Wahlomat](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/Presentation/Process/Voting.png?raw=true)
+
+### Notfall 
+Diese Idee haben wir für gut Befunden und haben darauf unser Vorgehen aufgebaut. Natürlich lässt sich diese Anwendung durch wenige Anpassungen auch auf die anderen Ideen Übertragen. 
+![Notfall](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/Presentation/Process/Notfall.jpg?raw=true)
+
+
+
+
