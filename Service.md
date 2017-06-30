@@ -33,15 +33,19 @@ Für weitere Implementierung könnte betrachtet werden die bestimmten Farbtöne,
 # 4. IFTTT
 Im Folgenden werden zwei Beispiele näher erläutert:
 
-> 1. Eintrag in GoogleDocs
-> 1. Versenden einer Email mit vordefinierten Text und Empfänger
+> 1. Versenden einer Email mit vordefiniertem Text und Empfänger
+> 2. Eintrag in GoogleDocs
+
+Die Einrichtung der Apletts erfolgt Analog für 1 und 2 durch wenige Klicks bei IFTTT. Dabei erstellt man zunächst ein neues Aplett mit *THIS* den Maker (Maker Webhooks) und dem entsprechende *THAT* (GoogleDocs oder Email). Die Konfiguration der Parameter ist Intuitiv gestaltet. Als Ergebnis entstehen zwei URLS, welche das Event auslösen.
 
 
-
+1. Die Applets sehen für Email und GoogleDocs relativ ähnlich aus. Hier ein Bsp. für Email
 ![IFTTT](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/Presentation/Process/IFTTT-Eevent.png?raw=true)
+<br>Nach dem die Buttons gedrückt werden erfolgen E-Mails in folgender Form.<br>
 ![eMail](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/Presentation/Process/IFTT-E-Mail.png?raw=true)
 
-
+2. Die Google Ausgabe erfolgt in folgende [GoogleTabelle](https://docs.google.com/spreadsheets/d/1bOYdlPPzAJKU_jrCtBR7uPHkmb8aE35SGqCPvQSsuRM/edit#gid=0)
+<br>
 
 
 
@@ -129,4 +133,73 @@ def 2google(message = ''):
 weiter Infos: 
 [GIT- Spreadsheets](https://github.com/burnash/gspread)
 [Spreadsheets](https://www.mattcutts.com/blog/write-google-spreadsheet-from-python/)
-https://docs.google.com/spreadsheets/d/1bOYdlPPzAJKU_jrCtBR7uPHkmb8aE35SGqCPvQSsuRM/edit?usp=sharing
+
+### 5.4 Zusammenführung 
+Zusätzlich ist es möglich auch nur [start.py](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/start.py) Datei zu starten und auf die Anweisungen warten, hier wurden die einzelnen Abschnitte zusammengefügt. Einige der Funktionen wie das aus **5.5** wurden ausgelassen, um das schreiben in die Google Tabellen nicht unnötig mehrfach durchzuführen. 
+```
+from scapy.all import *
+import subprocess
+import requests
+import time
+from time import localtime, strftime, sleep
+lastdetection = 0
+import urllib
+from oauth2client.service_account import ServiceAccountCredentials
+import gspread
+import locale
+import json
+
+#Das ist die Übergeordnete Methode (Mainmethode)
+def arp_display(pkt):
+  global lastdetection
+  if pkt.haslayer(DHCP):
+    #Hier muss die MAC-Adresse vom 1ten DashButton Helfer eingetragen werden
+    if pkt[Ether].src == '44:65:0d:f5:78:7b':
+      if(time.time() - lastdetection > 10):
+          print
+          print "Helfer"
+          ifttt_postB('Helfer eingetroffen')
+          2google('Helfer eingetroffen')
+    #Hier muss die MAC-Adresse vom 2ten DashButton  Patient eingetragen werden
+    elif pkt[Ether].src == 'ac:63:be:3d:ab:bd':
+      if(time.time() -lastdetection > 10):
+          print
+          print "Patient"
+          ifttt_post('Raum 225')
+          2google("Patient A")
+          lastdetection = time.time()
+    else:
+      #Falls keine Bekannte MAC-Adresse erkannt wird, erfolgt die Ausgabe aller gefundenen MAC-Adressen
+      print pkt[Ether].src
+
+# Methode zum IFTTT E-MAIL vom Patienten
+def ifttt_post(value):
+    url = 'https://maker.ifttt.com/trigger/Patient/with/key/1ZtlOAudE_eoCRCU0UVsa'
+    query = {'value1': value}
+    res = requests.post(url, data=query)
+    print(res.text)
+
+# Methode zum IFTT E-MAIL vom Helfer, alles OK
+def ifttt_postB(value):
+    url = 'https://maker.ifttt.com/trigger/Helfer/with/key/1ZtlOAudE_eoCRCU0UVsa'
+    query = {'value1': value}
+    res = requests.post(url, data=query)
+    print(res.text)
+
+# Methode zum IFTTT Schreiben in GoogleDocs
+def 2google(name):
+    url = 'https://maker.ifttt.com/trigger/2google/with/key/1ZtlOAudE_eoCRCU0UVsa'
+    lt = localtime()
+    tag = strftime("%-d. %B", lt)
+    uhrzeit = strftime("%-H:%M",lt)
+    wochentag = strftime("%A",lt)
+    print wochentag
+    value = wochentag
+    #Hier werden zwei Parameter an IFTTT übergeben zum einen der Wochentag und zum anderen der Name
+    query = {'value1': value , 'value2' : name}
+    res = requests.post(url, data=query)
+    print(res.text)
+    
+#2google("Script startet")  
+print sniff(prn=arp_display, filter="(udp and (port 67 or 68))", store=0)
+```
