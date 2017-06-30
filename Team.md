@@ -4,9 +4,9 @@
 * Dash Button
 
 ### Dimitri K.
-* IFTTT
-* Github
 * RaspberryPI (Python)
+* IFTTT (Docs & E-Mail)
+* Github 
 
 ### Waleri J.
 * Netzwerk
