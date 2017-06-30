@@ -18,5 +18,8 @@ Durch das EPK erhält man eine Übersicht über die Ereignisse und den Ablauf.
 
 # 3. Einordnung in IoT Architekturen
 ![](https://raw.githubusercontent.com/91kodi1bvg/Emergency-DashButton/master/Presentation/Process/Einordnung%20in%20IoT%20Architekturen.png)
+
 # 4. Aufzeigen des geschäftsrelevanten Beitrags 
+Mit unserem Business Model Canvas möchten wir einen Überblick über die wichtigsten Schlüsselfaktoren unseres Geschäftsmodells zu verschaffen und an Beispielen die Idee verständlich darstellen.
 ![BMC](https://github.com/91kodi1bvg/Emergency-DashButton/blob/master/Presentation/Process/BMC.png?raw=true)
+Dabei handelt es sich um eine BMC-Methode von Alexander Osterwalder.
