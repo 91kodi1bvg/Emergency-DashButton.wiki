@@ -11,4 +11,4 @@
 ### Waleri J.
 * Netzwerk
 * Philips Hue
-* Ablaufdiagramm
+* Ablaufdiagramme
